@@ -1,0 +1,34 @@
+{
+  "upbeat": {
+    "name": "Upbeat",
+    "name_km": "រស់រវើក"
+  },
+  "happy": {
+    "name": "Happy",
+    "name_km": "សប្បាយ"
+  },
+  "chill": {
+    "name": "Chill",
+    "name_km": "ស្ងប់ស្ងាត់"
+  },
+  "cinematic": {
+    "name": "Cinematic",
+    "name_km": "បែបភាពយន្ត"
+  },
+  "corporate": {
+    "name": "Corporate",
+    "name_km": "អាជីវកម្ម"
+  },
+  "electronic": {
+    "name": "Electronic",
+    "name_km": "អេឡិចត្រូនិក"
+  },
+  "acoustic": {
+    "name": "Acoustic",
+    "name_km": "អាគូស្ទិក"
+  },
+  "hiphop": {
+    "name": "Hip-Hop & Funk",
+    "name_km": "ហ៊ីបហប និងហ្វាំង"
+  }
+}

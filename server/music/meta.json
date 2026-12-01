@@ -1,0 +1,353 @@
+{
+  "upbeat/upbeat-forever": {
+    "name": "Upbeat Forever",
+    "artist": "Kevin MacLeod",
+    "duration": 194.69,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500063",
+    "credit": "\"Upbeat Forever\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500063), licensed under CC BY 4.0",
+    "mood": "energetic, bright, bouncy"
+  },
+  "upbeat/run-amok": {
+    "name": "Run Amok",
+    "artist": "Kevin MacLeod",
+    "duration": 107.2,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400024",
+    "credit": "\"Run Amok\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400024), licensed under CC BY 4.0",
+    "mood": "energetic, playful, fast"
+  },
+  "upbeat/movement-proposition": {
+    "name": "Movement Proposition",
+    "artist": "Kevin MacLeod",
+    "duration": 141.1,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100778",
+    "credit": "\"Movement Proposition\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100778), licensed under CC BY 4.0",
+    "mood": "driving, intense, action"
+  },
+  "upbeat/everything-is-groovy": {
+    "name": "Everything is groovy (How to move your body)",
+    "artist": "Komiku",
+    "duration": 116.0,
+    "license": "CC0-1.0",
+    "source": "https://archive.org/details/Komiku-HeliceAwesomeDanceAdventure",
+    "credit": "\"Everything is groovy (How to move your body)\" by Komiku (https://archive.org/details/Komiku-HeliceAwesomeDanceAdventure), licensed under CC0 1.0 (public domain)",
+    "mood": "groovy, dance, fun"
+  },
+  "upbeat/rock-n-roll-circuit": {
+    "name": "Rock'n Roll Circuit",
+    "artist": "Komiku",
+    "duration": 92.2,
+    "license": "CC0-1.0",
+    "source": "https://archive.org/details/komiku-incredible-kart-game",
+    "credit": "\"Rock'n Roll Circuit\" by Komiku (https://archive.org/details/komiku-incredible-kart-game), licensed under CC0 1.0 (public domain)",
+    "mood": "rock, energetic, fast"
+  },
+  "happy/monkeys-spinning-monkeys": {
+    "name": "Monkeys Spinning Monkeys",
+    "artist": "Kevin MacLeod",
+    "duration": 125.1,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011",
+    "credit": "\"Monkeys Spinning Monkeys\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011), licensed under CC BY 4.0",
+    "mood": "happy, silly, bouncy"
+  },
+  "happy/fluffing-a-duck": {
+    "name": "Fluffing a Duck",
+    "artist": "Kevin MacLeod",
+    "duration": 67.4,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100768",
+    "credit": "\"Fluffing a Duck\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100768), licensed under CC BY 4.0",
+    "mood": "funny, bouncy, cartoon"
+  },
+  "happy/happy-alley": {
+    "name": "Happy Alley",
+    "artist": "Kevin MacLeod",
+    "duration": 80.3,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100482",
+    "credit": "\"Happy Alley\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100482), licensed under CC BY 4.0",
+    "mood": "happy, bright, uplifting"
+  },
+  "happy/merry-go": {
+    "name": "Merry Go",
+    "artist": "Kevin MacLeod",
+    "duration": 120.5,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100731",
+    "credit": "\"Merry Go\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100731), licensed under CC BY 4.0",
+    "mood": "cheerful, bouncy, light"
+  },
+  "happy/together-to-play": {
+    "name": "Together to play !",
+    "artist": "Komiku",
+    "duration": 128.0,
+    "license": "CC0-1.0",
+    "source": "https://archive.org/details/komiku-animal-summer-music-camp",
+    "credit": "\"Together to play !\" by Komiku (https://archive.org/details/komiku-animal-summer-music-camp), licensed under CC0 1.0 (public domain)",
+    "mood": "happy, warm, playful"
+  },
+  "chill/easy-lemon": {
+    "name": "Easy Lemon",
+    "artist": "Kevin MacLeod",
+    "duration": 126.4,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200076",
+    "credit": "\"Easy Lemon\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200076), licensed under CC BY 4.0",
+    "mood": "calm, bright, relaxed"
+  },
+  "chill/lobby-time": {
+    "name": "Lobby Time",
+    "artist": "Kevin MacLeod",
+    "duration": 193.3,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600054",
+    "credit": "\"Lobby Time\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600054), licensed under CC BY 4.0",
+    "mood": "relaxed, smooth, groovy"
+  },
+  "chill/dreamer": {
+    "name": "Dreamer",
+    "artist": "Kevin MacLeod",
+    "duration": 204.1,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600043",
+    "credit": "\"Dreamer\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600043), licensed under CC BY 4.0",
+    "mood": "dreamy, calm, soft"
+  },
+  "chill/chill-wave": {
+    "name": "Chill Wave",
+    "artist": "Kevin MacLeod",
+    "duration": 240.07,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600048",
+    "credit": "\"Chill Wave\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600048), licensed under CC BY 4.0",
+    "mood": "chill, groovy, laid-back"
+  },
+  "chill/cliff-road-chill": {
+    "name": "Cliff Road Chill",
+    "artist": "Komiku",
+    "duration": 88.0,
+    "license": "CC0-1.0",
+    "source": "https://archive.org/details/komiku-cliff-road-chill",
+    "credit": "\"Cliff Road Chill\" by Komiku (https://archive.org/details/komiku-cliff-road-chill), licensed under CC0 1.0 (public domain)",
+    "mood": "chill, mellow, travel"
+  },
+  "cinematic/heroic-age": {
+    "name": "Heroic Age",
+    "artist": "Kevin MacLeod",
+    "duration": 97.5,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100848",
+    "credit": "\"Heroic Age\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100848), licensed under CC BY 4.0",
+    "mood": "epic, heroic, driving"
+  },
+  "cinematic/our-story-begins": {
+    "name": "Our Story Begins",
+    "artist": "Kevin MacLeod",
+    "duration": 84.6,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100856",
+    "credit": "\"Our Story Begins\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100856), licensed under CC BY 4.0",
+    "mood": "epic, hopeful, intro"
+  },
+  "cinematic/volatile-reaction": {
+    "name": "Volatile Reaction",
+    "artist": "Kevin MacLeod",
+    "duration": 165.36,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400039",
+    "credit": "\"Volatile Reaction\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400039), licensed under CC BY 4.0",
+    "mood": "dark, intense, action"
+  },
+  "cinematic/investigations": {
+    "name": "Investigations",
+    "artist": "Kevin MacLeod",
+    "duration": 93.6,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100646",
+    "credit": "\"Investigations\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100646), licensed under CC BY 4.0",
+    "mood": "mysterious, sneaky, curious"
+  },
+  "cinematic/action-discovery": {
+    "name": "Action Discovery",
+    "artist": "Komiku",
+    "duration": 100.2,
+    "license": "CC0-1.0",
+    "source": "https://archive.org/details/Komiku-the_binge_watchers",
+    "credit": "\"Action Discovery\" by Komiku (https://archive.org/details/Komiku-the_binge_watchers), licensed under CC0 1.0 (public domain)",
+    "mood": "suspense, action, discovery"
+  },
+  "corporate/carefree": {
+    "name": "Carefree",
+    "artist": "Kevin MacLeod",
+    "duration": 205.2,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037",
+    "credit": "\"Carefree\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037), licensed under CC BY 4.0",
+    "mood": "positive, light, uplifting"
+  },
+  "corporate/brightly-fancy": {
+    "name": "Brightly Fancy",
+    "artist": "Kevin MacLeod",
+    "duration": 134.8,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100883",
+    "credit": "\"Brightly Fancy\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100883), licensed under CC BY 4.0",
+    "mood": "bright, elegant, uplifting"
+  },
+  "corporate/impact-moderato": {
+    "name": "Impact Moderato",
+    "artist": "Kevin MacLeod",
+    "duration": 75.7,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100618",
+    "credit": "\"Impact Moderato\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100618), licensed under CC BY 4.0",
+    "mood": "calm, steady, professional"
+  },
+  "corporate/wallpaper": {
+    "name": "Wallpaper",
+    "artist": "Kevin MacLeod",
+    "duration": 220.06,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100843",
+    "credit": "\"Wallpaper\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100843), licensed under CC BY 4.0",
+    "mood": "light, background, positive"
+  },
+  "electronic/itty-bitty-8-bit": {
+    "name": "Itty Bitty 8 Bit",
+    "artist": "Kevin MacLeod",
+    "duration": 193.82,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100764",
+    "credit": "\"Itty Bitty 8 Bit\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100764), licensed under CC BY 4.0",
+    "mood": "chiptune, bright, retro"
+  },
+  "electronic/bit-shift": {
+    "name": "Bit Shift",
+    "artist": "Kevin MacLeod",
+    "duration": 192.1,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600045",
+    "credit": "\"Bit Shift\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600045), licensed under CC BY 4.0",
+    "mood": "electronic, groovy, techy"
+  },
+  "electronic/aitech": {
+    "name": "Aitech",
+    "artist": "Kevin MacLeod",
+    "duration": 151.0,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100336",
+    "credit": "\"Aitech\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100336), licensed under CC BY 4.0",
+    "mood": "electronic, futuristic, bright"
+  },
+  "electronic/exit-the-premises": {
+    "name": "Exit the Premises",
+    "artist": "Kevin MacLeod",
+    "duration": 210.08,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500029",
+    "credit": "\"Exit the Premises\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500029), licensed under CC BY 4.0",
+    "mood": "electronic, driving, intense"
+  },
+  "electronic/not-a-club": {
+    "name": "I'm in the Not-a-Club",
+    "artist": "Komiku",
+    "duration": 72.0,
+    "license": "CC0-1.0",
+    "source": "https://archive.org/details/Komiku-HeliceAwesomeDanceAdventure",
+    "credit": "\"I'm in the Not-a-Club\" by Komiku (https://archive.org/details/Komiku-HeliceAwesomeDanceAdventure), licensed under CC0 1.0 (public domain)",
+    "mood": "dance, electronic, fun"
+  },
+  "acoustic/off-to-osaka": {
+    "name": "Off to Osaka",
+    "artist": "Kevin MacLeod",
+    "duration": 109.8,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100128",
+    "credit": "\"Off to Osaka\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100128), licensed under CC BY 4.0",
+    "mood": "bright, travel, uplifting"
+  },
+  "acoustic/red-hair-blue-sky": {
+    "name": "Red Hair, Blue Sky",
+    "artist": "Monplaisir",
+    "duration": 136.2,
+    "license": "CC0-1.0",
+    "source": "https://archive.org/details/Monplaisir-RelaxingUkulele",
+    "credit": "\"Red Hair, Blue Sky\" by Monplaisir (https://archive.org/details/Monplaisir-RelaxingUkulele), licensed under CC0 1.0 (public domain)",
+    "mood": "ukulele, warm, relaxed"
+  },
+  "acoustic/sincere-love": {
+    "name": "Sincere Love",
+    "artist": "Monplaisir",
+    "duration": 101.0,
+    "license": "CC0-1.0",
+    "source": "https://archive.org/details/Monplaisir-RelaxingUkulele",
+    "credit": "\"Sincere Love\" by Monplaisir (https://archive.org/details/Monplaisir-RelaxingUkulele), licensed under CC0 1.0 (public domain)",
+    "mood": "ukulele, tender, calm"
+  },
+  "acoustic/play-the-guitar-for-me": {
+    "name": "Play the guitar for me !",
+    "artist": "Komiku",
+    "duration": 147.2,
+    "license": "CC0-1.0",
+    "source": "https://archive.org/details/komiku-animal-summer-music-camp",
+    "credit": "\"Play the guitar for me !\" by Komiku (https://archive.org/details/komiku-animal-summer-music-camp), licensed under CC0 1.0 (public domain)",
+    "mood": "guitar, warm, gentle"
+  },
+  "acoustic/happy-mandolin": {
+    "name": "A happy mandolin is a happy mandolin !",
+    "artist": "Komiku",
+    "duration": 140.1,
+    "license": "CC0-1.0",
+    "source": "https://archive.org/details/komiku-animal-summer-music-camp",
+    "credit": "\"A happy mandolin is a happy mandolin !\" by Komiku (https://archive.org/details/komiku-animal-summer-music-camp), licensed under CC0 1.0 (public domain)",
+    "mood": "mandolin, happy, folk"
+  },
+  "hiphop/dirt-rhodes": {
+    "name": "Dirt Rhodes",
+    "artist": "Kevin MacLeod",
+    "duration": 120.1,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100542",
+    "credit": "\"Dirt Rhodes\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100542), licensed under CC BY 4.0",
+    "mood": "lo-fi, groovy, mellow"
+  },
+  "hiphop/basic-implosion": {
+    "name": "Basic Implosion",
+    "artist": "Kevin MacLeod",
+    "duration": 189.54,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600032",
+    "credit": "\"Basic Implosion\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600032), licensed under CC BY 4.0",
+    "mood": "hip-hop, dark, groovy"
+  },
+  "hiphop/danger-storm": {
+    "name": "Danger Storm",
+    "artist": "Kevin MacLeod",
+    "duration": 195.1,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500065",
+    "credit": "\"Danger Storm\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500065), licensed under CC BY 4.0",
+    "mood": "hip-hop, mysterious, swagger"
+  },
+  "hiphop/groove-grove": {
+    "name": "Groove Grove",
+    "artist": "Kevin MacLeod",
+    "duration": 205.8,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200054",
+    "credit": "\"Groove Grove\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200054), licensed under CC BY 4.0",
+    "mood": "groovy, laid-back, smooth"
+  },
+  "hiphop/funk-game-loop": {
+    "name": "Funk Game Loop",
+    "artist": "Kevin MacLeod",
+    "duration": 56.6,
+    "license": "CC-BY-4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100839",
+    "credit": "\"Funk Game Loop\" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100839), licensed under CC BY 4.0",
+    "mood": "funk, bouncy, loop"
+  }
+}
