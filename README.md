@@ -1,8 +1,5 @@
 # kve-music
 
-Library files for KVE Video Editor, served to the app through jsDelivr:
-`https://cdn.jsdelivr.net/gh/mutitatester1-create/kve-music@<tag>/server/...`
+KVE Video Editor music library (CC0 and CC BY). Served to the KVE app through jsDelivr and updated automatically from the app's repo; do not edit here.
 
-Every file is listed in its folder's `meta.json` with its licence, author and source
-(CC0, CC BY 4.0, SIL OFL 1.1 or Apache 2.0). CC BY works must be credited as given in
-`credit`. Fonts keep their own licences (OFL / Apache 2.0).
+Every file's licence, author and source is in its folder's `meta.json`.
